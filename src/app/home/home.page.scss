@@ -1,0 +1,142 @@
+.landing-container {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.welcome-section {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding: 1rem;
+
+  .main-heading {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0.5rem 0;
+    color: var(--ion-color-primary);
+  }
+
+  .sub-heading {
+    font-size: 1.1rem;
+    color: var(--ion-color-medium);
+    margin: 0.5rem 0;
+  }
+}
+
+.cards-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+}
+
+.feature-card {
+  margin: 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+
+  &:hover, &:active {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  }
+
+  ion-card-header {
+    padding: 1.25rem;
+  }
+
+  ion-card-content {
+    padding: 0 1.25rem 1.25rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  .card-header-content {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    .card-icon {
+      font-size: 2.5rem;
+      flex-shrink: 0;
+    }
+
+    .card-text {
+      flex: 1;
+
+      ion-card-subtitle {
+        font-size: 0.85rem;
+        margin-bottom: 0.25rem;
+        opacity: 0.8;
+      }
+
+      ion-card-title {
+        font-size: 1.4rem;
+        font-weight: 600;
+      }
+    }
+  }
+}
+
+// Mobile-first responsive design
+@media (max-width: 576px) {
+  .welcome-section {
+    .main-heading {
+      font-size: 1.75rem;
+    }
+
+    .sub-heading {
+      font-size: 1rem;
+    }
+  }
+
+  .feature-card {
+    .card-header-content {
+      .card-icon {
+        font-size: 2rem;
+      }
+
+      .card-text {
+        ion-card-title {
+          font-size: 1.2rem;
+        }
+      }
+    }
+  }
+}
+
+// Tablet and larger screens
+@media (min-width: 768px) {
+  .landing-container {
+    max-width: 600px;
+    padding: 1rem;
+  }
+
+  .welcome-section {
+    .main-heading {
+      font-size: 2.5rem;
+    }
+
+    .sub-heading {
+      font-size: 1.25rem;
+    }
+  }
+
+  .cards-container {
+    gap: 1.5rem;
+  }
+
+  .feature-card {
+    ion-card-content {
+      font-size: 1rem;
+    }
+  }
+}
+
+// Large screens
+@media (min-width: 1024px) {
+  .landing-container {
+    max-width: 800px;
+  }
+}
